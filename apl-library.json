@@ -1,0 +1,20 @@
+{
+  "name": "adc_appkit",
+  "package": "adc-appkit",
+  "version": "1.0.0",
+  "title": "مكتبة adc_appkit للغة APL",
+  "description": "مكتبة adc_appkit للغة APL. كلمات عربية للغة APL تلف حزمة adc_appkit.",
+  "entry": "adc_appkit_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "adc-appkit"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "adc_appkit"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-adc_appkit"
+}
